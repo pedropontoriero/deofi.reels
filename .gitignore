@@ -1,0 +1,17 @@
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+
+# Material de trabajo y exportaciones (no subir videos pesados al repo)
+*.mp4
+*.webm
+*.mov
+*.mp3
+*.wav
+clips/
+exports/
